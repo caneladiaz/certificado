@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Certificado</title>
+
+    <!-- AQUÍ VA EL CSS (IMPORTANTE) -->
+    <link rel="stylesheet" href="C:\Users\admin\Documents\Quinto año\sexto año\certificado\css\styles.css">
+</head>
+
+<body>
+
+<div class="contenedor">
+    <div class="formulario">
+
+    <input type="text" id="inputNombre" placeholder="Ingrese nombre">
+
+    <input type="text" id="inputCurso" placeholder="Ingrese curso">
+
+    <input type="date" id="inputFecha">
+
+</div>
+
+    <div id="certificado">
+
+        <!-- BOTÓN FUERA DEL CERTIFICADO (MEJOR) -->
+    </div>
+
+<button onclick="imprimirCertificado()" class="btn-pdf" id="btnPDF" disabled>
+    📄 Generar PDF
+</button>
+
+    <div id="certificado">
+
+        <div class="marca-agua">
+            INSTITUCIÓN EDUCATIVA
+        </div>
+
+        <div class="encabezado">
+            <img src="logo.png" class="logo">
+
+            <div class="titulo">
+                <h1>CERTIFICADO</h1>
+                <p>Certificado N°: <span id="numeroCertificado"></span></p>
+            </div>
+        </div>
+
+        <hr>
+
+        <p class="texto">Se otorga el presente certificado a:</p>
+
+        <h2 id="nombre">Nombre del participante</h2>
+
+        <p class="texto">Por haber completado satisfactoriamente el curso:</p>
+
+        <h3 id="curso">Nombre del curso</h3>
+
+        <p class="texto">En la fecha:</p>
+
+        <h4 id="fecha">--</h4>
+
+        <div class="firmas">
+            <div>
+                <p>Director</p>
+            </div>
+
+            <div>
+                <p>Instructor</p>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>

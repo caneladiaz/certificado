@@ -1,0 +1,210 @@
+/* BODY CENTRADO Y FONDO BONITO */
+body {
+    margin: 0;
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    /* FONDO ELEGANTE */
+    background: linear-gradient(135deg, #1e3a8a, #0f172a);
+
+    font-family: "Georgia", serif;
+}
+
+/* CONTENEDOR */
+.contenedor {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* CERTIFICADO */
+#certificado {
+    width: 1000px;
+    height: 650px;
+    padding: 60px;
+
+    /* FONDO MÁS BONITO (no blanco plano) */
+    background: linear-gradient(to bottom, #ffffff, #f3f4f6);
+
+    border: 12px double #1e3a8a;
+    border-radius: 20px;
+
+    box-shadow: 0 25px 50px rgba(0,0,0,0.5);
+
+    position: relative;
+
+    transition: transform 0.3s ease;
+}
+
+/* EFECTO HOVER */
+#certificado:hover {
+    transform: scale(1.01);
+}
+
+/* MARCA DE AGUA */
+.marca-agua {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%) rotate(-25deg);
+
+    font-size: 80px;
+    font-weight: bold;
+    color: rgba(30, 58, 138, 0.07);
+}
+
+/* ENCABEZADO */
+.encabezado {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    width: 90px;
+}
+
+/* TITULO */
+.titulo h1 {
+    margin: 0;
+    font-size: 55px;
+    color: #1e3a8a;
+    letter-spacing: 3px;
+}
+
+/* LINEA BONITA */
+hr {
+    border: none;
+    height: 2px;
+    background: linear-gradient(to right, transparent, #1e3a8a, transparent);
+    margin: 25px 0;
+}
+
+/* TEXTOS */
+.texto {
+    font-size: 22px;
+    color: #374151;
+}
+
+/* NOMBRE DESTACADO */
+#nombre {
+    font-size: 42px;
+    font-weight: bold;
+    color: #111827;
+}
+
+/* CURSO */
+#curso {
+    font-size: 30px;
+    color: #065f46;
+    font-style: italic;
+}
+
+/* FECHA */
+#fecha {
+    font-size: 22px;
+}
+
+/* FIRMAS */
+.firmas {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 80px;
+}
+
+.firmas div {
+    text-align: center;
+}
+
+.firmas div::before {
+    content: "";
+    display: block;
+    width: 200px;
+    height: 2px;
+    background: black;
+    margin-bottom: 10px;
+}
+
+/* BOTÓN */
+.btn-pdf {
+    margin-top: 25px;
+    padding: 15px 30px;
+
+    font-size: 18px;
+    font-weight: bold;
+
+    color: white;
+    background: linear-gradient(135deg, #2563eb, #1e3a8a);
+
+    border: none;
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+
+    transition: all 0.3s ease;
+}
+
+.btn-pdf:hover {
+    transform: translateY(-3px);
+}
+
+/* IMPRESIÓN */
+@media print {
+    body {
+        background: white;
+    }
+
+    .btn-pdf {
+        display: none;
+    }
+}
+
+@page {
+    size: landscape;
+}
+
+/* FORMULARIO */
+.formulario {
+    margin-bottom: 20px;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+.formulario input {
+    padding: 10px;
+    font-size: 16px;
+
+    border-radius: 8px;
+    border: 1px solid #ccc;
+
+    outline: none;
+}
+
+.formulario input:focus {
+    border-color: #1e3a8a;
+}
+
+.marca-agua {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    width: 300px;
+    height: 300px;
+
+    background-image: url("logo.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+
+    opacity: 0.08;
+}
